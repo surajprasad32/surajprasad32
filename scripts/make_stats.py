@@ -88,9 +88,9 @@ def languages_card(user: dict) -> str:
         x += width
     body += "</g>"
     for i, (name, size) in enumerate(top):
-        cx, cy = (30 if i % 2 == 0 else 185), 88 + (i // 2) * 26
+        cx, cy = (30 if i % 2 == 0 else 205), 88 + (i // 2) * 26
         body += (
-            f'<circle cx="{cx}" cy="{cy - 4}" r="5" fill="{escape(colors[name])}"/>'
+            f'<circle cx="{cx}" cy="{cy - 4}" r="5" fill="{escape(colors[name])}" stroke="#8b949e" stroke-width="0.5"/>'
             f'<text x="{cx + 12}" y="{cy}" {FONT} font-size="12" fill="{TEXT}">{escape(name)} {100 * size / total:.1f}%</text>'
         )
     return frame("Most Used Languages", 350, body)

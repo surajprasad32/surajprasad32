@@ -96,9 +96,9 @@ M.Tech Software Engineering from DTU. At Samsung SRIB, I built agentic developer
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=surajprasad32&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" height="170" alt="GitHub Stats"/>
+<img src="stats/github-stats.svg" height="170" alt="GitHub Stats"/>
 &nbsp;&nbsp;
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=surajprasad32&theme=tokyonight&hide_border=true&layout=compact&langs_count=8&hide=html,css" height="170" alt="Top Languages"/>
+<img src="stats/top-languages.svg" height="170" alt="Top Languages"/>
 
 <br/><br/>
 

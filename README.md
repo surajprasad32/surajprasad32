@@ -37,7 +37,6 @@ M.Tech Software Engineering from DTU. At Samsung SRIB, I built agentic developer
 | Project | Description | Highlight |
 |---------|-------------|-----------|
 | [**speculative-decoding**](https://github.com/surajprasad32/speculative-decoding) | From-scratch PyTorch pipeline — GPT-2 draft + GPT-2 XL verifier · 5 controlled experiments on T4 GPU | **2.1× throughput** on greedy sampling |
-| [**blog-cms-api**](https://github.com/surajprasad32/blog-cms-api) | Production-grade Blog CMS REST API — FastAPI, PostgreSQL, JWT RBAC, Docker | Fully containerized |
 
 ---
 

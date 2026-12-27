@@ -36,7 +36,9 @@ M.Tech Software Engineering from DTU. At Samsung SRIB, I built agentic developer
 
 | Project | Description | Highlight |
 |---------|-------------|-----------|
+| [**ai-news-agent**](https://github.com/surajprasad32/ai-news-agent) | AI news digest that checks every claim against a word-for-word quote and other sources · Python, Gemini API, GitHub Actions · [Live app](https://surajprasad32.github.io/ai-news-agent/) | **Trust label** on every story, set by code and not by a model |
 | [**speculative-decoding**](https://github.com/surajprasad32/speculative-decoding) | From-scratch PyTorch pipeline — GPT-2 draft + GPT-2 XL verifier · 5 controlled experiments on T4 GPU | **2.1× throughput** on greedy sampling |
+| [**job-app**](https://github.com/surajprasad32/job-app) | Installable job tracker (PWA) with a daily shortlist and application stages · plain JavaScript, no server | **Private by design** — data stays in your own private repo |
 
 ---
 
